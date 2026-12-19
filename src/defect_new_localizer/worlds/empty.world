@@ -1,0 +1,29 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="default">
+    <!-- 无地面：背景纯净，避免地平线边缘与损伤混淆 -->
+    <scene>
+      <shadows>false</shadows>
+      <ambient>0.30 0.30 0.30 1</ambient>
+      <background>0.58 0.58 0.58 1</background>
+    </scene>
+
+    <!-- 主光：从 +X 侧斜上方，使凹坑产生明显明暗差（缺陷检测依赖） -->
+    <light type="directional" name="key">
+      <cast_shadows>false</cast_shadows>
+      <pose>0 0 5 0 0 0</pose>
+      <diffuse>0.75 0.75 0.75 1</diffuse>
+      <specular>0.08 0.08 0.08 1</specular>
+      <direction>-0.72 0.36 -0.60</direction>
+    </light>
+
+    <!-- 补光：从 -X 侧打过来，避免环绕采集时背面完全漆黑 -->
+    <light type="directional" name="fill">
+      <cast_shadows>false</cast_shadows>
+      <pose>0 0 5 0 0 0</pose>
+      <diffuse>0.42 0.42 0.44 1</diffuse>
+      <specular>0.05 0.05 0.05 1</specular>
+      <direction>0.70 -0.30 -0.65</direction>
+    </light>
+  </world>
+</sdf>

@@ -1,0 +1,19 @@
+{
+  "name": "irregular_star_r50",
+  "R_mm": 50.0,
+  "H_mm": 200.0,
+  "source": "Blender 5.3, blender_gen_cylinder.py (seed=42)",
+  "shape": "irregular star, 9 random boundary radii 12~28 mm, angular jitter +-0.12 rad",
+  "depth_mm": {
+    "coefficient": 4.0,
+    "profile": "D*(1-rho/r_b(phi))^1.5",
+    "measured_max": 3.62
+  },
+  "center": {
+    "azimuth_deg": 0.0,
+    "z_mm": 120.0
+  },
+  "visual_stl": "irregular_visual.stl",
+  "collision_stl": "irregular_collision.stl",
+  "n_tris": 28812
+}
